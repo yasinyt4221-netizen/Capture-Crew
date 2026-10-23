@@ -5466,6 +5466,10 @@ body {
   filter: saturate(0.78) contrast(1.12) brightness(0.82);
 }
 
+.founder-card-yasin img {
+  object-position: 54% 42%;
+}
+
 .founder-copy h3 {
   font-family: var(--font-script);
   font-size: clamp(2.4rem, 4.2vw, 4.2rem);
