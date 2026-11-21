@@ -17,9 +17,9 @@ const CHANNELS = {
   actress: {
     label: "CH1 Actress",
     clips: [
+      "./assets/videos/actress/actress-04.mp4",
       "./assets/videos/actress/actress-02.mp4",
       "./assets/videos/actress/actress-03.mp4",
-      "./assets/videos/actress/actress-04.mp4",
     ],
   },
   influencer: {
