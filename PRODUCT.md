@@ -30,7 +30,8 @@ Booking happens in Instagram DMs (@capture_crew_hh). The site copies a ready ser
 
 - Services: cinematic shoots, actress reels, influencer videos, events, portraits, brand films, editing and color, content strategy, iPhone 17 Pro Max shoots.
 - Founders: Capture Hemu (@_capture_hemu_), Kolli Harsha (@_kolli_x007). Two founders.
-- Crew: Sonu (@__smiley_sonu__), Yashu (@yashusingh_28), Nayeem (@i_like__powerstar_).
+- Crew: Sonu (@__smiley_sonu__), Yashu (@yashusingh_28), Nayeem (@i_like__powerstar_), Wahid (@wahid_frames).
+
 ## Brand Commitments
 
 - Black and red colour theme (user-pinned for the redesign).
@@ -38,7 +39,7 @@ Booking happens in Instagram DMs (@capture_crew_hh). The site copies a ready ser
 
 ## Evidence on Hand
 
-- Vertical reels: `assets/videos/actress/actress-01..04.mp4`, `assets/videos/influencers/influencer-01..02.mp4`.
+- Vertical reels: `assets/videos/actress/actress-02..04.mp4`, `assets/videos/influencers/influencer-01..02.mp4`.
 - Portraits: `assets/founders/`, `assets/crew/`. Project imagery: `assets/projects/`, `assets/hero/`.
 - Claims used on the site: 1000+ projects, 250+ social edits, 100+ events. No testimonials, prices, or client logos exist; do not invent them.
 
