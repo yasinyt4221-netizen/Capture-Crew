@@ -1,5 +1,5 @@
 // shortcut: WhatsApp keys stay hidden until a number is set here (digits with country code, e.g. "919800000000").
-const WHATSAPP_NUMBER = "";
+const WHATSAPP_NUMBER = "916302768485";
 
 const INSTAGRAM_DM_URL = "https://ig.me/m/capture_crew_hh";
 const ALL_SERVICES = [

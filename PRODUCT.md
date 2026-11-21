@@ -24,15 +24,13 @@ Small founder-led crew that shoots on iPhone with a cinematic look and edits for
 
 ## Operating Context
 
-Booking happens in Instagram DMs (@capture_crew_hh). The site copies a ready services message to the clipboard, then opens the DM. A WhatsApp booking button is wanted; the number is not decided yet.
+Booking happens in Instagram DMs (@capture_crew_hh). The site copies a ready services message to the clipboard, then opens the DM. WhatsApp booking goes to +91 63027 68485.
 
 ## Capabilities and Constraints
 
 - Services: cinematic shoots, actress reels, influencer videos, events, portraits, brand films, editing and color, content strategy, iPhone 17 Pro Max shoots.
 - Founders: Capture Hemu (@_capture_hemu_), Kolli Harsha (@_kolli_x007). Two founders.
 - Crew: Sonu (@__smiley_sonu__), Yashu (@yashusingh_28), Nayeem (@i_like__powerstar_).
-- Undecided: WhatsApp number.
-
 ## Brand Commitments
 
 - Black and red colour theme (user-pinned for the redesign).
